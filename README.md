@@ -10,8 +10,6 @@ macOS/Linux: `python3 nomina.py`
 ## Prueba de ejemplo
 Cédula de prueba del enunciado: 1710034065; sueldo 600; horas extra 10; bono 50; anticipos 25. Neto mostrado: $597.53.
 
-## Captura
-Pendiente: incorporar captura real del recibo ejecutado.
 
 ## Colaboradores
 | Colaborador | Usuario de GitHub | Mejora realizada | Commit |
